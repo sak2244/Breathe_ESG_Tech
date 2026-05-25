@@ -1,0 +1,14 @@
+{
+  "JFK-LHR": 5540,
+  "LHR-JFK": 5540,
+  "SFO-NRT": 8250,
+  "NRT-SFO": 8250,
+  "ORD-DFW": 1290,
+  "DFW-ORD": 1290,
+  "BOS-ATL": 1520,
+  "ATL-BOS": 1520,
+  "CDG-FRA": 450,
+  "FRA-CDG": 450,
+  "JFK-SFO": 4150,
+  "LAX-ORD": 2800
+}

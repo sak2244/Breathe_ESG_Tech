@@ -1,0 +1,16 @@
+Expense Type,Transaction Date,Amount,Currency,From Location,To Location,Class,City,Nights,Employee ID
+Airfare,2024-01-10,842.50,USD,JFK,LHR,Business,,,E10234
+Airfare,2024-01-22,1250.00,USD,SFO,NRT,Economy,,,E10234
+Hotel,2024-01-11,450.00,USD,,,,"London",3,E10234
+Hotel,2024-02-05,320.00,USD,,,,"Chicago",2,E10567
+Rail,2024-02-14,89.00,USD,,,,,E10567
+Airfare,2024-03-01,0.00,USD,LAX,LAX,Economy,,,E10890
+Airfare,2024-03-15,650.00,USD,ORD,DFW,,,E10890
+Taxi,2024-03-16,45.00,USD,,,,,E10890
+Airfare,2024-04-02,1100.00,USD,XXX,YYY,Business,,,E10234
+Hotel,2024-04-10,890.00,USD,,,,"San Francisco",4,E10234
+Airfare,2024-05-01,520.00,USD,BOS,ATL,Economy,,,E10567
+Airfare,2024-05-20,780.00,USD,CDG,FRA,Economy,,,E11001
+Ground,2024-06-01,120.00,USD,,,,,E11001
+Airfare,2024-06-15,,USD,SEA,,Economy,,,E10890
+Hotel,2024-07-01,210.00,USD,,,,"Denver",1,E10567
